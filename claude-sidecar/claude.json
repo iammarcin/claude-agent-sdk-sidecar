@@ -1,0 +1,57 @@
+{
+  "numStartups": 1,
+  "installMethod": "unknown",
+  "autoUpdates": true,
+  "customApiKeyResponses": {
+    "approved": [],
+    "rejected": [
+      "tawrdPRj4lQ-rnagkQAA"
+    ]
+  },
+  "cachedStatsigGates": {
+    "tengu_disable_bypass_permissions_mode": false
+  },
+  "firstStartTime": "2025-09-27T12:54:04.636Z",
+  "userID": "b096c616344a75d908cf4125e6d27724be794adbf07c190afb838a54ff83c1f6",
+  "projects": {
+    "/app": {
+      "allowedTools": [],
+      "history": [],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastCost": 0,
+      "lastAPIDuration": 0,
+      "lastToolDuration": 0,
+      "lastDuration": 33958,
+      "lastLinesAdded": 0,
+      "lastLinesRemoved": 0,
+      "lastTotalInputTokens": 0,
+      "lastTotalOutputTokens": 0,
+      "lastTotalCacheCreationInputTokens": 0,
+      "lastTotalCacheReadInputTokens": 0,
+      "lastTotalWebSearchRequests": 0,
+      "lastSessionId": "ada5b091-2ddb-42e8-83a0-4dd4e4e5646e"
+    }
+  },
+  "oauthAccount": {
+    "accountUuid": "bae56d43-69aa-4f7b-ae8e-74cc01c0cf2b",
+    "emailAddress": "marcinnocode@gmail.com",
+    "organizationUuid": "7b08deac-1484-45ef-a0f5-c0b82c592f4c",
+    "displayName": "Marcin",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "marcinnocode@gmail.com's Organization"
+  },
+  "claudeCodeFirstTokenDate": "2025-03-23T05:05:25.795018Z",
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "1.0.127",
+  "hasOpusPlanDefault": false,
+  "subscriptionNoticeCount": 0,
+  "hasAvailableSubscription": false
+}
